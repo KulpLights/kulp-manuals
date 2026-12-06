@@ -122,9 +122,18 @@ This manual covers the **hardware** of the Kulp Lights controllers.
 
     [:octicons-arrow-right-24: BBB-OLED](boards/bbb-oled.md) · [Pi-OLED](boards/pi-oled.md)
 
+-   **K-FMT**
+
+    ---
+
+    FM transmitter kit: broadcasts the show audio with RDS song titles. Plugs into USB and an
+    audio output on any FPP device.
+
+    [:octicons-arrow-right-24: K-FMT](boards/k-fmt.md)
+
 </div>
 
-Every one of these boards is a *cape* (or *hat*) for a **PocketBeagle 2**, a **BeagleBone Black**
+Every one of these boards, apart from the K-FMT, is a *cape* (or *hat*) for a **PocketBeagle 2**, a **BeagleBone Black**
 or a **Raspberry Pi** and runs **FPP (Falcon Player)**. FPP is the software that plays your show, and it has its own
 manual at **[manual.falconplayer.com](https://manual.falconplayer.com)**. This manual
 doesn't repeat that one. It covers what the FPP manual can't:

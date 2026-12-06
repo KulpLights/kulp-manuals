@@ -43,6 +43,9 @@ the same audio as the line output, and FPP's FM transmitter plugin controls it o
 !!! warning
     Broadcasting on FM is regulated. Check the power and frequency rules where you live.
 
+Boards without the FM socket can use the [K-FMT FM transmitter kit](../boards/k-fmt.md) instead: it
+plugs into a USB port and the audio output.
+
 
 ## USB sound cards
 

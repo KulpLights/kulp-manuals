@@ -20,6 +20,7 @@ Before you write, check [Troubleshooting](troubleshooting.md). It also lists
 | SD card with FPP | all boards |
 | microSD extender, USB extension cable | all boards |
 | [Si4713 FM transmitter](https://kulplights.com/product/fm-transmitter-si4713/) | boards with built-in audio (plugs into the FM socket) |
+| [K-FMT FM transmitter kit](https://kulplights.com/product/k-fmt-fm-transmitter-kit/) | any FPP device (USB and a 3.5 mm audio output); see [K-FMT](boards/k-fmt.md) |
 | OLED display | all boards |
 
 See the [accessories page](https://kulplights.com/product-category/accessories/).
