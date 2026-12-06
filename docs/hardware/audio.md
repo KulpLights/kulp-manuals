@@ -26,8 +26,9 @@ noise.
 
 Boards with built-in audio also have an 11-pin socket marked
 `RST SCL SDA 3.3V G L R` for the plug-in
-[Si4713 FM transmitter](https://kulplights.com/product/fm-transmitter-si4713/). The module receives
-the same audio as the line output, and FPP's FM transmitter plugin controls it over I²C.
+[Si4713 FM transmitter](../boards/si4713.md). The module receives
+the same audio as the line output, and FPP's FM transmitter plugin controls it over I²C. The reset
+pin differs between boards; see the [reset pin table](../boards/si4713.md#reset-pin).
 
 | Pin | Signal |
 |---|---|

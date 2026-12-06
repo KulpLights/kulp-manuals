@@ -87,7 +87,7 @@ See [Differential ports](../hardware/differential.md).
 | USB-A | — | 3 ports, [USB](../hardware/network-usb-rtc.md#usb-ports) |
 | OLED | `GND 3.3V SCL SDA` | [Controls & display](../hardware/controls.md) |
 | Audio out | 3.5 mm jack | [Audio](../hardware/audio.md) |
-| FM transmitter | `RST SCL SDA 3.3V G L R` | [Audio](../hardware/audio.md#fm-transmitter-socket) |
+| FM transmitter | `RST SCL SDA 3.3V G L R` | For the [Si4713 module](si4713.md). Reset pin **P1-04**. |
 | Fan | `Fan 5V` | [Fan](../hardware/expansion.md#fan) |
 | Expansion | `Exp` | [Expansion header](../hardware/expansion.md) |
 | RTC battery | coin-cell holder (underside) | [Clock](../hardware/network-usb-rtc.md#real-time-clock-rtc) |

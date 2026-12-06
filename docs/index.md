@@ -122,14 +122,14 @@ This manual covers the **hardware** of the Kulp Lights controllers.
 
     [:octicons-arrow-right-24: BBB-OLED](boards/bbb-oled.md) · [Pi-OLED](boards/pi-oled.md)
 
--   **K-FMT**
+-   **K-FMT · Si4713**
 
     ---
 
-    FM transmitter kit: broadcasts the show audio with RDS song titles. Plugs into USB and an
-    audio output on any FPP device.
+    FM transmitters that broadcast the show audio with RDS song titles. The Si4713 plugs into the
+    FM socket on boards with audio; the K-FMT kit plugs into USB on any FPP device.
 
-    [:octicons-arrow-right-24: K-FMT](boards/k-fmt.md)
+    [:octicons-arrow-right-24: K-FMT](boards/k-fmt.md) · [Si4713](boards/si4713.md)
 
 </div>
 

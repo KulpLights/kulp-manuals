@@ -128,6 +128,7 @@ The [BBB-OLED](bbb-oled.md) and [Pi-OLED](pi-oled.md) add a status display, menu
 real-time clock and a temperature sensor to a BeagleBone Black or Raspberry Pi running FPP, with no
 outputs of their own. The PiOLED 3.0 also adds a high-quality line-level audio output.
 
+The [Si4713](si4713.md) FM transmitter plugs into the FM socket on boards with built-in audio.
 The [K-FMT](k-fmt.md) is an FM transmitter kit that plugs into a USB port and an audio output on any
 FPP device, and broadcasts the show audio with RDS song titles. It doesn't need an FM socket on the
 controller.

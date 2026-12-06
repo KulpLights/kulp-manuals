@@ -276,7 +276,7 @@ See [Differential ports](../hardware/differential.md).{silk_note}
 | USB-A | — | {b['usb']} port{'s' if b['usb']>1 else ' (use the included USB extension cable)'}, [USB](../hardware/network-usb-rtc.md#usb-ports) |
 | OLED | `GND 3.3V SCL SDA` | [Controls & display](../hardware/controls.md) |
 """ + ("""| Audio out | 3.5 mm jack | [Audio](../hardware/audio.md) |
-| FM transmitter | `RST SCL SDA 3.3V G L R` | [Audio](../hardware/audio.md#fm-transmitter-socket) |
+| FM transmitter | `RST SCL SDA 3.3V G L R` | For the [Si4713 module](si4713.md). Reset pin **P1-04**. |
 """ if b['audio'] else "") + ("""| Fan | `Fan 5V` | [Fan](../hardware/expansion.md#fan) |
 """ if b['fan'] else "") + ("""| Expansion | `Exp` | [Expansion header](../hardware/expansion.md) |
 """ if b['exp'] else "") + f"""| RTC battery | coin-cell holder{' (underside)' if b['fam']=='k8' else ''} | [Clock](../hardware/network-usb-rtc.md#real-time-clock-rtc) |

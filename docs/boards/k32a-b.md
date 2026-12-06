@@ -139,7 +139,7 @@ FPP sets up a disabled DMX output on each. See [DMX / serial](../hardware/dmx.md
 The built-in **PCM5102A** stereo DAC drives the **3.5 mm line-out jack**, which opens into the notch
 in the left-hand edge. The 11-pin **FM transmitter socket** below the top block of ports
 (`R L GND 3.3V SDA SCL P9-22`) takes the optional
-[Si4713 FM transmitter](https://kulplights.com/product/fm-transmitter-si4713/). See
+[Si4713 FM transmitter](si4713.md). Its reset pin is **P9-22**. See
 [Audio](../hardware/audio.md).
 
 ### Other connectors

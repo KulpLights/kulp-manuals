@@ -19,7 +19,7 @@ Before you write, check [Troubleshooting](troubleshooting.md). It also lists
 | Raspberry Pi 4 | K8-Pi, K2-Pi-Servo |
 | SD card with FPP | all boards |
 | microSD extender, USB extension cable | all boards |
-| [Si4713 FM transmitter](https://kulplights.com/product/fm-transmitter-si4713/) | boards with built-in audio (plugs into the FM socket) |
+| [Si4713 FM transmitter](https://kulplights.com/product/fm-transmitter-si4713/) | boards with built-in audio (plugs into the FM socket); see [Si4713](boards/si4713.md) |
 | [K-FMT FM transmitter kit](https://kulplights.com/product/k-fmt-fm-transmitter-kit/) | any FPP device (USB and a 3.5 mm audio output); see [K-FMT](boards/k-fmt.md) |
 | OLED display | all boards |
 

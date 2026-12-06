@@ -122,6 +122,7 @@ nav:
           - BBB-OLED: boards/bbb-oled.md
           - Pi-OLED: boards/pi-oled.md
           - K-FMT FM transmitter: boards/k-fmt.md
+          - Si4713 FM transmitter: boards/si4713.md
   - Software (FPP):
       - First boot: software/first-boot.md
       - Configuring outputs: software/outputs.md
