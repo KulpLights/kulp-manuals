@@ -82,7 +82,12 @@ module's aren't needed, and shorting them is safe whatever value is fitted.
 !!! tip "Recommended before fitting the module"
     **Melt a blob of solder across C3 and across C4** so each one is shorted. You don't need to
     remove the parts first. You can also replace them with 0 Ω resistors (0603 or 0805 both fit).
-    Both are just inside the 5-pin row, at the **RF** end; see the diagram in step 2.
+    They're the two larger tan parts next to the **RF** and **AL** pins, just inside the 5-pin row:
+
+    ![C3 and C4 on the module, marked where the solder goes](../assets/boards/K-FMT-module-c3c4.webp){ .board loading=lazy width="420" }
+
+    <small>The yellow marks show where each blob goes: across the capacitor, joining the solder at
+    both ends.</small>
 
 If you skip this step and the audio sounds thin, you can still do it later: take the module back
 out, bridge the two caps and refit it.
