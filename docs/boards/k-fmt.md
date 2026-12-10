@@ -180,11 +180,17 @@ air:
 | Channel | The frequency it's transmitting on. |
 | FSM | The transmitter's state. **Transmitting** is the normal state. |
 | Carrier | Whether the carrier is on. |
-| Audio peak | The loudest level since the last clear, out of 15, and whether it clipped. |
+| Audio peak | The loudest input level since the last clear, out of 15. |
 
-To set the audio level, play the loudest song in your show and press **Clear Audio Peak**. If the
-panel reports clipping, lower **TX Input Buffer Gain**. If the radio sounds quiet compared with other
-stations, raise it.
+To set the audio level, play a few of the loudest songs in your show and listen on a radio:
+
+- If loud passages sound **distorted**, lower **TX Input Buffer Gain** one step.
+- If the station sounds **quiet** next to other stations, raise it one step.
+
+Go by what you hear, not by the **Audio peak** reading. It's a coarse 0–15 scale, and loud music
+normally reaches **15** while the broadcast is still inside the FM limit and clean. Turning the gain
+down just because it shows 15 only makes the station quieter. Older recordings are often mastered
+several dB quieter than recent ones; that's in the songs, not the transmitter.
 
 ## Troubleshooting
 
@@ -193,7 +199,7 @@ stations, raise it.
 | Audio is thin or tinny, with no bass, at any setting | C3, C4, R1 and R2 on the module aren't shorted. See the optional [step 1](#1-short-c3-c4-r1-and-r2-on-the-module-optional). |
 | No audio at all, but the carrier is on (radio goes quiet) | The audio cable, and that FPP's audio output is set to the device the K-FMT is plugged into. |
 | The plugin page says it's disconnected | The USB cable and port. Restart FPPD after plugging it in. |
-| Distortion on loud passages | Lower **TX Input Buffer Gain** until the status panel stops reporting clipping. |
+| Distortion on loud passages | Lower **TX Input Buffer Gain** one step at a time until it sounds clean on a radio. (An **Audio peak** of 15 on its own isn't a problem.) |
 | Hiss, or another station breaking through | Pick a clearer frequency. |
 | Short range | Use the antenna at full length and upright, set Transmit Power to High, or move to an outdoor antenna mounted up high. |
 
