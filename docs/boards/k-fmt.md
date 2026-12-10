@@ -20,7 +20,7 @@ BeagleBone, a PocketBeagle 2 or a Raspberry Pi. It doesn't need an FM socket on 
 | FPP | **10.0 or later**, with the **KulpLights K-FMT/QN8027** plugin |
 | USB | one free USB-A port on the FPP device (the kit includes a USB-A to USB-C cable) |
 | Audio | a 3.5 mm stereo output on the FPP device, and a 3.5 mm stereo male-to-male cable (**not included**) |
-| Tools | a small Phillips screwdriver, a wrench or pliers for the antenna nut, and a soldering iron for the recommended [step 1](#1-bridge-c3-and-c4-on-the-module-optional-but-recommended) |
+| Tools | a small Phillips screwdriver, a wrench or pliers for the antenna nut, and, only for the optional [step 1](#1-bridge-c3-and-c4-on-the-module-optional), a fine-tipped soldering iron |
 
 For the audio output, use any of these:
 
@@ -72,14 +72,21 @@ With the logo at the top left, as in the picture:
 
 ## Assembly
 
-### 1. Bridge C3 and C4 on the module (optional, but recommended)
+### 1. Bridge C3 and C4 on the module (optional)
 
 Some QN8027 modules ship with small capacitors in **C3** and **C4**, on the left and right audio
 inputs, that cut off most of the bass and midrange. The radio then sounds thin and tinny, and no
 setting in the plugin fixes it. The K-FMT carrier already has the capacitors the audio needs, so the
 module's aren't needed, and shorting them is safe whatever value is fitted.
 
-!!! tip "Recommended before fitting the module"
+!!! note "This step is optional, and it's hard to do"
+    The K-FMT works fine without it; the audio just has less bass. The two capacitors are tiny
+    surface-mount parts packed close to the module's pins, and bridging them takes a fine-tipped
+    iron, flux, magnification and a steady hand. It's easy to bridge the wrong pads or lift a part
+    off the board. **If you aren't comfortable with fine surface-mount soldering, skip this step**
+    and go straight to [step 2](#2-fit-the-module).
+
+!!! tip "If you do want to bridge them"
     **Melt a blob of solder across C3 and across C4** so each one is shorted. You don't need to
     remove the parts first. You can also replace them with 0 Ω resistors (0603 or 0805 both fit).
     They're the two larger tan parts next to the **RF** and **AL** pins, just inside the 5-pin row:
@@ -175,7 +182,7 @@ stations, raise it.
 
 | Problem | What to check |
 |---|---|
-| Audio is thin or tinny, with no bass, at any setting | C3 and C4 on the module aren't bridged. See [step 1](#1-bridge-c3-and-c4-on-the-module-optional-but-recommended). |
+| Audio is thin or tinny, with no bass, at any setting | C3 and C4 on the module aren't bridged. See the optional [step 1](#1-bridge-c3-and-c4-on-the-module-optional). |
 | No audio at all, but the carrier is on (radio goes quiet) | The audio cable, and that FPP's audio output is set to the device the K-FMT is plugged into. |
 | The plugin page says it's disconnected | The USB cable and port. Restart FPPD after plugging it in. |
 | Distortion on loud passages | Lower **TX Input Buffer Gain** until the status panel stops reporting clipping. |
