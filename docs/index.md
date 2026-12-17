@@ -109,6 +109,21 @@ This manual covers the **hardware** of the Kulp Lights controllers.
 
 </div>
 
+## Receivers
+
+<div class="grid cards" markdown>
+
+-   **KRX**
+
+    ---
+
+    4 pixel outputs at the far end of a differential cable, with a test mode, data LEDs and
+    automatic port power.
+
+    [:octicons-arrow-right-24: KRX](boards/krx.md)
+
+</div>
+
 ## Displays & add-ons
 
 <div class="grid cards" markdown>
@@ -133,7 +148,7 @@ This manual covers the **hardware** of the Kulp Lights controllers.
 
 </div>
 
-Every one of these boards, apart from the K-FMT, is a *cape* (or *hat*) for a **PocketBeagle 2**, a **BeagleBone Black**
+Every one of these boards, apart from the KRX and the K-FMT, is a *cape* (or *hat*) for a **PocketBeagle 2**, a **BeagleBone Black**
 or a **Raspberry Pi** and runs **FPP (Falcon Player)**. FPP is the software that plays your show, and it has its own
 manual at **[manual.falconplayer.com](https://manual.falconplayer.com)**. This manual
 doesn't repeat that one. It covers what the FPP manual can't:

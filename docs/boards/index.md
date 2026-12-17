@@ -122,6 +122,12 @@ All three are hats for the **Raspberry Pi**, which provides the network and USB 
 their pixel ports with its DPIPixels output: up to 1600 pixels per string, with smart receivers in
 v1 or v2 mode. See [Raspberry Pi](../hardware/raspberry-pi.md).
 
+## Receivers
+
+The [KRX](krx.md) receiver turns one differential port back into four pixel outputs at the prop,
+powered from its own 5–24 V supply. It has a built-in test mode and switches its port power off when
+the show isn't sending data.
+
 ## Displays & add-ons
 
 The [BBB-OLED](bbb-oled.md) and [Pi-OLED](pi-oled.md) add a status display, menu buttons, a

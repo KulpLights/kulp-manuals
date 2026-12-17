@@ -37,6 +37,8 @@ There is **no ground and no power** on the cable; all eight wires are data.
 Any receiver that uses the standard four-strings-per-RJ45 differential pinout above will
 work. That includes the Kulp Lights receivers and Falcon-compatible receivers.
 
+- [KRX](../boards/krx.md): 4 strings, with a built-in test mode, data LEDs and automatic port power.
+  One per port: it isn't a smart receiver and can't be chained.
 - [Smart Receiver SRx1](https://kulplights.com/product/smart-receiver-v2/): 4 strings.
 - [Long-range SRx2](https://kulplights.com/product/lr-srx2/) and [SRx4](https://kulplights.com/product/lr-srx4/).
 

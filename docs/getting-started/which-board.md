@@ -29,6 +29,7 @@ To tell them apart at a glance:
 | **8** ribbon-cable (HUB75) headers in two rows of four, on a cape the size of a BeagleBone | [OctoPlus](../boards/octoplus.md) |
 | **16** pixel plugs, **4** RJ45s in a 2 × 2 block, `ttyS1`/`ttyS2` on the left edge, a BeagleBone underneath | [K16A-B](../boards/k16a-b.md) (retired) |
 | **32** pixel plugs with fuses along the top and bottom edges, **4** RJ45s in a 2 × 2 block, a BeagleBone underneath | [K32A-B](../boards/k32a-b.md) (retired) |
+| **4** green pixel plugs with fuses, **1** RJ45 and a **Test** button on a small (83 × 64 mm) board, no processor board | [KRX](../boards/krx.md) receiver |
 | An OLED and **4** buttons on a small board plugged onto one BeagleBone header, no outputs | [BBB-OLED](../boards/bbb-oled.md) |
 | An OLED and **4** buttons on a Raspberry Pi, no outputs (the full-size one has a 3.5 mm jack) | [Pi-OLED](../boards/pi-oled.md) |
 | **8** green pixel plugs, no fuses, **3** RJ45s along the top, a Raspberry Pi underneath | [K8-Pi](../boards/k8-pi.md) |
@@ -144,6 +145,10 @@ To tell them apart at a glance:
 -   ![K2-Pi0](../assets/boards/K2-Pi0-photo.webp){ loading=lazy }
 
     **K2-Pi0**
+
+-   ![KRX](../assets/boards/KRX-photo.webp){ loading=lazy }
+
+    **KRX**
 
 </div>
 
